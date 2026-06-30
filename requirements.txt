@@ -1,0 +1,2 @@
+httpx>=0.28.0
+tenacity>=8.0.0

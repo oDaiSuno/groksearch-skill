@@ -1,0 +1,11 @@
+{
+    "GUDA_BASE_URL": "https://code.guda.studio",
+    "GUDA_API_KEY": "",
+    "GROK_BASE_URL": "https://api.x.ai",
+    "GROK_API_KEY": "",
+    "GROK_MODEL": "grok-4.20-beta",
+    "TAVILY_BASE_URL": "https://api.tavily.com",
+    "TAVILY_API_KEY": "",
+    "FIRECRAWL_BASE_URL": "https://api.firecrawl.dev/v2",
+    "FIRECRAWL_API_KEY": ""
+}

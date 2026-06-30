@@ -1,0 +1,31 @@
+# --- Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- 构建与打包 ---
+build/
+dist/
+*.egg-info/
+
+# --- 运行时缓存 ---
+.groksearch-skill/
+
+
+# --- 配置密钥（含真实 API Key，切勿提交） ---
+# 模板 config.example.json 与 SEARCH_SYSTEM_PROMPT.md 仍可纳入版本控制
+config/config.json
+
+# --- 历史搜索记录（每次运行的 ToolOutput 与个人研究日志） ---
+# 保留目录结构占位
+history/
+!history/.gitkeep
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db

@@ -1,0 +1,48 @@
+{
+  "intent": {
+    "core_question": "",
+    "query_type": "factual | comparative | exploratory | analytical",
+    "time_sensitivity": "realtime | recent | historical | irrelevant",
+    "domain": "",
+    "premise_valid": true,
+    "ambiguities": [],
+    "unverified_terms": []
+  },
+  "complexity": {
+    "level": 1,
+    "estimated_sub_queries": 1,
+    "estimated_tool_calls": 1,
+    "justification": ""
+  },
+  "sub_queries": [
+    {
+      "id": "sq1",
+      "goal": "",
+      "expected_output": "",
+      "boundary": "",
+      "depends_on": [],
+      "tool_hint": "search | fetch | map"
+    }
+  ],
+  "search_terms": [
+    {
+      "term": "",
+      "purpose": "sq1",
+      "round": 1,
+      "approach": "broad_first | narrow_first | targeted",
+      "fallback_plan": ""
+    }
+  ],
+  "tool_mappings": [
+    {
+      "sub_query_id": "sq1",
+      "tool": "search | fetch | map",
+      "reason": ""
+    }
+  ],
+  "execution": {
+    "parallel_groups": [["sq1"]],
+    "sequential": [],
+    "estimated_rounds": 1
+  }
+}
